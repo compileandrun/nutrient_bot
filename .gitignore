@@ -1,0 +1,12 @@
+.env
+secrets.sh
+*.json
+__pycache__/
+*.pyc
+.venv/
+terraform/
+.claude/
+.DS_Store
+*.zip
+*.pptx
+gitignore
