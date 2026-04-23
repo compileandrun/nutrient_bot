@@ -14,11 +14,11 @@ SERVICE_NAME="nutrition-bot"
 IMAGE="gcr.io/$PROJECT_ID/$SERVICE_NAME"
 
 echo "▶ Step 1/4 — Authenticating with GCP..."
-#gcloud auth configure-docker --quiet
+gcloud auth configure-docker --quiet
 
 echo "▶ Step 2/4 — Building and pushing Docker image..."
-#docker build -t "$IMAGE" .
-#docker push "$IMAGE"
+docker build -t "$IMAGE" .
+docker push "$IMAGE"
 
 echo "▶ Step 3/4 — Deploying to Cloud Run..."
 gcloud run deploy "$SERVICE_NAME" \
