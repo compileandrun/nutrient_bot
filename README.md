@@ -12,8 +12,8 @@ Runs on Google Cloud Run — serverless, always available, essentially free at p
 nutrient_bot helps you track your daily nutrition without any manual data entry. Take a photo of your meal (or just describe it in text), and nutrient_bot instantly logs the nutrients, shows how the meal fits into your day, and suggests what to eat next to meet your daily targets.
 
 ### How to access
-In Telegram you can search for: @koraycan_bot
-Or you can use this link: https://t.me/koraycan_bot
+In Telegram you can search for: @koraycan_bot. \
+Alternatively, you can use this link: https://t.me/koraycan_bot
 
 ### How a typical interaction looks
 
