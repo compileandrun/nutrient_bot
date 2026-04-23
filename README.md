@@ -13,7 +13,7 @@ nutrient_bot helps you track your daily nutrition without any manual data entry.
 
 ### How to access
 In Telegram you can search for: @koraycan_bot. \
-Alternatively, you can use this link: https://t.me/koraycan_bot
+Alternatively, you can use this link: [https://t.me/koraycan_bot](https://t.me/koraycan_bot)
 
 ### How a typical interaction looks
 
